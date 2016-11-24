@@ -1,5 +1,3 @@
-# Logging
-
 Logging is done via OSLog.
 
 The subsystem is `io.rc2.MacClient`. The current categories are
