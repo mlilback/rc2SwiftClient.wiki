@@ -1,5 +1,3 @@
-# Targets
-
 The project is broken into a number of targets. Many are frameworks for [separation of concerns](https://en.wikipedia.org/wiki/Separation_of_concerns). 
 
 ## MacClient
