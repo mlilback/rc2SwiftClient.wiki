@@ -28,3 +28,7 @@ Mode for 'io.rc2.MacClient(parser)'  INFO
 ```
 
 I recommend to set your default to INFO and then set specific categories to DEBUG as needed.
+
+## Live viewing of logs
+
+To stream in terminal, use `sudo log stream --level=debug --predicate 'subsystem contains "io.rc2"'`
