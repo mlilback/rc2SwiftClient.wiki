@@ -1,0 +1,1 @@
+Various notes associated with the Rc2 client applications.
