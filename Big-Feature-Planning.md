@@ -21,5 +21,5 @@
 5. kubernetes
 6. file hierarchy
 7. hdfs
-8. git integration
-9. graphics
+8. graphics
+9. git integration
